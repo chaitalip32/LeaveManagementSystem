@@ -109,12 +109,6 @@ Configure the required application settings and email credentials securely. Do n
 - Run the application using IIS Express.
 - Access the application through the local browser.
 
-## 🔐 Security Considerations
-
-- Avoid storing database passwords and email credentials directly in publicly accessible source code.
-- Use secure configuration management for sensitive information.
-- Implement appropriate authentication and authorization for application modules.
-
 ## 🎯 Project Objectives
 
 - Automate employee leave management.
